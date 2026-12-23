@@ -13,4 +13,8 @@ npm ci
 npm run dev
 ```
 
-The API must be available for live content. The development server runs independently of the production build, which currently flags an unused React import in [Home.tsx](src/components/Home.tsx).
+The API must be available for live content.
+
+## Build and preview
+
+Run `npm run build` to check the TypeScript code and generate the production files in `dist/`. Run `npm run preview` to serve that build locally.
